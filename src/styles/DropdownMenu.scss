@@ -1,0 +1,70 @@
+:root {
+  --orange-500: #f97316;
+  --orange-600: #ea580c;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+  --white: #ffffff;
+}
+
+/* Dropdown Container */
+.dropdown-container {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown Toggle Button */
+.dropdown-toggle-button {
+  background-color: var(--white);
+  color: var(--gray-700);
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 9999px;
+  border: 1px solid var(--gray-300);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+.dropdown-toggle-button:hover {
+  background-color: var(--gray-200);
+  color: var(--orange-500);
+  border-color: var(--orange-500);
+}
+
+/* Dropdown Menu List */
+.dropdown-menu-list {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 20;
+  min-width: 150px;
+  background-color: var(--white);
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  margin-top: 0.5rem;
+  padding: 0.5rem 0;
+  list-style-type: none;
+}
+
+/* Dropdown Item Button */
+.dropdown-item-button {
+  width: 100%;
+  text-align: left;
+  background-color: transparent;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  color: var(--gray-700);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.dropdown-item-button:hover {
+  background-color: var(--gray-100);
+  color: var(--orange-500);
+}

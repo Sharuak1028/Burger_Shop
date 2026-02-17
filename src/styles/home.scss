@@ -1,0 +1,143 @@
+/* Home Page */
+.home-page-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 6rem; // Add top padding to account for the header
+  padding-bottom: 2rem;
+}
+
+.home-background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  z-index: -2; /* Correct z-index to be behind content and overlay */
+}
+
+.home-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1; /* Correct z-index to be between background and content */
+}
+
+.home-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 2rem;
+  max-width: 1280px; /* Limit content width */
+  margin: auto; /* Center content horizontally */
+}
+
+.hero-heading {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.hero-subheading {
+  font-size: 1.25rem;
+  max-width: 40rem;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.cta-button {
+  background-color: #f97316;
+  color: white;
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #ea580c;
+}
+
+/* The hero image container is now always visible */
+.hero-image-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem; /* Add space on mobile */
+}
+
+.burger-image-frame {
+  width: 100%;
+  max-width: 25rem; /* Set a max-width for consistency */
+  height: auto; /* Allow height to adjust */
+  overflow: hidden;
+  border-radius: 1.5rem;
+  position: relative;
+}
+
+.burger-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Change to contain to ensure the whole image is visible */
+}
+
+@media (min-width: 768px) {
+  .home-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    gap: 3rem;
+  }
+
+  .hero-text-container {
+    flex: 1;
+  }
+
+  .hero-image-container {
+    flex: 1;
+    margin-top: 0; /* Remove top margin on desktop */
+  }
+}
+
+/* Animations - Ensure these are in sync with your component */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-fade-in-down { animation: fadeInDown 1s ease-out; }
+.animate-fade-in { animation: fadeIn 1s ease-out; }
+.animate-pop-in { animation: popIn 0.8s cubic-bezier(0.68, -0.55, 0.27, 1.55); }
+.animate-fade-in-right { animation: fadeInRight 1s ease-out; }

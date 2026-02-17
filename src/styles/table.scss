@@ -1,0 +1,89 @@
+// Define variables used in this file
+$dark: #374151; // A dark gray for consistency
+$gray-light: #f3f4f6;
+$orange-500: #f97316;
+$red-500: #ef4444;
+
+.tableClass {
+  background-color: $gray-light;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  main {
+    max-width: 900px;
+    background-color: white;
+    margin: auto;
+    padding: 2rem;
+    overflow-x: auto;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+    > table {
+      width: 100%;
+      text-align: center;
+      border-collapse: collapse;
+
+      tr {
+        background-color: white;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: $gray-light;
+        }
+
+        &:last-child {
+          td:first-child {
+            border-bottom-left-radius: 10px;
+          }
+          td:last-child {
+            border-bottom-right-radius: 10px;
+          }
+        }
+      }
+
+      td, th {
+        padding: 1rem;
+      }
+
+      th {
+        background-color: $dark;
+        color: white;
+        &:first-child {
+          border-top-left-radius: 10px;
+        }
+        &:last-child {
+          border-top-right-radius: 10px;
+        }
+      }
+
+      td {
+        color: $dark;
+
+        > img {
+          width: 30px;
+          height: 30px;
+          border-radius: 100%;
+        }
+
+        > a {
+          color: $orange-500;
+          text-decoration: none;
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+        > button {
+          border: none;
+          background: none;
+          cursor: pointer;
+          margin: 0.25rem;
+          color: $red-500;
+          font-size: 1.25rem;
+        }
+      }
+    }
+  }
+}
